@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Arunodaya Auto Works & Spa | Car Detailing Bengaluru</title>
+<meta name="description" content="Best car wash and car detailing service in Bengaluru. Foam wash, interior detailing, ceramic coating and polishing. Book instantly on WhatsApp."/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--primary:#2563eb;
+--dark:#0f172a;
+--accent:#22c55e;
+--bg:#f1f5f9;
+--card:#ffffff;
+}
+
+*{box-sizing:border-box}
+
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+background:var(--bg);
+color:#1e293b;
+}
+
+/* HERO */
+header{
+background:linear-gradient(120deg,#0f172a,#1e3a8a);
+color:white;
+padding:100px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:46px;
+margin-bottom:10px
+}
+
+header p{
+font-size:19px;
+opacity:.9
+}
+
+.hero-btns{
+margin-top:25px
+}
+
+.hero-btns button{
+margin:6px
+}
+
+/* NAV */
+nav{
+background:#020617;
+padding:14px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:100
+}
+
+nav a{
+color:white;
+margin:0 18px;
+text-decoration:none;
+font-weight:500
+}
+
+nav a:hover{
+color:var(--primary)
+}
+
+section{
+padding:80px 20px;
+max-width:1100px;
+margin:auto
+}
+
+.section-title{
+text-align:center;
+margin-bottom:45px
+}
+
+.section-title h2{
+font-size:34px
+}
+
+.section-title p{
+color:#64748b
+}
+
+/* SERVICE CARDS */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:22px
+}
+
+.card{
+background:white;
+padding:26px;
+border-radius:14px;
+box-shadow:0 10px 25px rgba(0,0,0,0.06);
+transition:.25s
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 18px 35px rgba(0,0,0,0.1)
+}
+
+button{
+background:var(--primary);
+color:white;
+border:none;
+padding:13px 22px;
+border-radius:8px;
+cursor:pointer;
+font-weight:500
+}
+
+button:hover{opacity:.9}
+
+.whatsapp{background:var(--accent)}
+
+/* BEFORE AFTER */
+.compare-section{
+text-align:center
+}
+
+.compare-wrapper{
+max-width:750px;
+margin:auto
+}
+
+.compare-wrapper img{
+width:100%;
+border-radius:12px
+}
+
+/* GALLERY */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:15px
+}
+
+.gallery img{
+width:100%;
+height:210px;
+object-fit:cover;
+border-radius:12px
+}
+
+/* REVIEWS */
+.reviews{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px
+}
+
+.review{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 6px 18px rgba(0,0,0,0.06)
+}
+
+/* BOOKING */
+form{
+display:grid;
+gap:12px
+}
+
+input,select,textarea{
+padding:11px;
+border-radius:6px;
+border:1px solid #ccc;
+font-family:Poppins
+}
+
+/* CONTACT */
+.contact-box{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px
+}
+
+.map{
+margin-top:20px;
+border-radius:12px;
+overflow:hidden
+}
+
+footer{
+background:#020617;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px
+}
+
+/* FLOAT WHATSAPP */
+.whatsapp-float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50px;
+font-weight:600;
+text-decoration:none;
+box-shadow:0 10px 25px rgba(0,0,0,0.25)
+}
+
+@media(max-width:600px){
+header h1{font-size:30px}
+}
+</style>
+
+<script>
+function sendBooking(e){
+ e.preventDefault();
+
+ let name=document.getElementById("name").value;
+ let phone=document.getElementById("phone").value;
+ let car=document.getElementById("car").value;
+ let service=document.getElementById("service").value;
+
+ let message=`Hello, I want to book a car service.%0AName: ${name}%0APhone: ${phone}%0ACar: ${car}%0AService: ${service}`;
+
+ window.open(`https://wa.me/?text=${message}`);
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Arunodaya Auto Works & Spa</h1>
+<p>Premium Car Wash • Detailing • Ceramic Coating in Bengaluru</p>
+
+<div class="hero-btns">
+<button class="whatsapp" onclick="window.location.href='https://wa.me/'">Book on WhatsApp</button>
+<button onclick="document.getElementById('services').scrollIntoView()">View Services</button>
+</div>
+</header>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#before">Results</a>
+<a href="#gallery">Gallery</a>
+<a href="#reviews">Reviews</a>
+<a href="#booking">Booking</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="services">
+<div class="section-title">
+<h2>Our Services</h2>
+<p>Complete professional car care services</p>
+</div>
+
+<div class="services">
+<div class="card"><h3>🚗 Foam Wash</h3><p>High pressure foam wash with tyre polish.</p></div>
+<div class="card"><h3>🧼 Interior Detailing</h3><p>Deep cleaning, vacuum and dashboard polish.</p></div>
+<div class="card"><h3>✨ Car Polishing</h3><p>Restore paint shine and remove swirl marks.</p></div>
+<div class="card"><h3>🛡 Ceramic Coating</h3><p>Premium long lasting paint protection.</p></div>
+<div class="card"><h3>🔧 Engine Cleaning</h3><p>Professional engine bay cleaning service.</p></div>
+<div class="card"><h3>🎨 Dent & Paint</h3><p>Dent removal and professional repaint.</p></div>
+</div>
+</section>
+
+<section id="before" class="compare-section">
+<div class="section-title">
+<h2>Before & After Results</h2>
+<p>See the transformation after detailing</p>
+</div>
+
+<div class="compare-wrapper">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="car detailing">
+</div>
+</section>
+
+<section id="gallery">
+<div class="section-title">
+<h2>Our Work Gallery</h2>
+</div>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9">
+<img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e">
+<img src="https://images.unsplash.com/photo-1542365887-3fdfbde0f6c1">
+<img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc">
+</div>
+</section>
+
+<section id="reviews">
+<div class="section-title">
+<h2>Customer Reviews</h2>
+</div>
+
+<div class="reviews">
+<div class="review">⭐⭐⭐⭐⭐<p>Excellent detailing. My car looks brand new!</p></div>
+<div class="review">⭐⭐⭐⭐⭐<p>Very professional staff and quick service.</p></div>
+<div class="review">⭐⭐⭐⭐⭐<p>Best car wash service in the area.</p></div>
+</div>
+</section>
+
+<section id="booking">
+<div class="section-title">
+<h2>Book Your Service</h2>
+<p>Send booking request directly on WhatsApp</p>
+</div>
+
+<div class="card">
+<form onsubmit="sendBooking(event)">
+<input id="name" type="text" placeholder="Your Name" required>
+<input id="phone" type="tel" placeholder="Phone Number" required>
+<input id="car" type="text" placeholder="Car Model">
+<select id="service">
+<option>Foam Wash</option>
+<option>Interior Detailing</option>
+<option>Car Polishing</option>
+<option>Ceramic Coating</option>
+</select>
+<button type="submit">Send Booking</button>
+</form>
+</div>
+</section>
+
+<section id="contact">
+<div class="section-title">
+<h2>Visit Our Garage</h2>
+</div>
+
+<div class="contact-box">
+<div class="card">
+<h3>📍 Location</h3>
+<p>Bengaluru, Karnataka</p>
+</div>
+
+<div class="card">
+<h3>📞 Phone</h3>
+<p>+91 XXXXX XXXXX</p>
+</div>
+
+<div class="card">
+<h3>⏰ Hours</h3>
+<p>9:30 AM – 9:30 PM</p>
+</div>
+</div>
+
+<div class="map">
+<iframe src="https://maps.google.com/maps?q=bengaluru&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="300"></iframe>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Arunodaya Auto Works & Spa • All Rights Reserved</p>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/">WhatsApp</a>
+
+</body>
+</html>
